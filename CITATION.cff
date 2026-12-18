@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use What Agents Forget in your work, please cite it as below."
+title: "What Agents Forget: a small lab for agent context and memory experiments"
+version: 0.1.0
+date-released: 2026-12-18
+authors:
+  - alias: codeyoungth
+license: MIT
+keywords:
+  - llm agents
+  - context engineering
+  - agent memory
+  - evaluation

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "what-agents-forget"
+version = "0.1.0"
+description = "A small, reproducible lab for studying what LLM agents remember, forget, and get wrong over long tasks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "codeyoungth" }]
+keywords = ["llm", "agents", "context-engineering", "memory", "evaluation"]
+dependencies = []
+
+[project.scripts]
+context-drift = "context_drift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
